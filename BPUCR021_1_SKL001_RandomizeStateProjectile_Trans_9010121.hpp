@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_BPUCR021_1_SKL001_RandomizeStateProjectile_Trans_9010121_HPP
+#define UE4SS_SDK_BPUCR021_1_SKL001_RandomizeStateProjectile_Trans_9010121_HPP
+
+class ABPUCR021_1_SKL001_RandomizeStateProjectile_Trans_9010121_C : public ABPUCR021_1_SKL001_RandomizeStateProjectile_C
+{
+}; // Size: 0x6C0
+
+#endif

@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_BPUCR003_3_SKL003_GravityBullet_Blowaway_9030103_HPP
+#define UE4SS_SDK_BPUCR003_3_SKL003_GravityBullet_Blowaway_9030103_HPP
+
+class ABPUCR003_3_SKL003_GravityBullet_Blowaway_9030103_C : public AImmovableDamageProjectileCommon_C
+{
+}; // Size: 0x680
+
+#endif

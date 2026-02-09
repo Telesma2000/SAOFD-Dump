@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_BPUCR017_5_ULT_HPP
+#define UE4SS_SDK_BPUCR017_5_ULT_HPP
+
+class ABPUCR017_5_ULT_C : public ASGUCR017ULT
+{
+}; // Size: 0x720
+
+#endif

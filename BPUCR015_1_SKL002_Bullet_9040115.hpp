@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_BPUCR015_1_SKL002_Bullet_9040115_HPP
+#define UE4SS_SDK_BPUCR015_1_SKL002_Bullet_9040115_HPP
+
+class ABPUCR015_1_SKL002_Bullet_9040115_C : public ABPUCR015_1_SKL002_Bullet_C
+{
+}; // Size: 0x6F0
+
+#endif

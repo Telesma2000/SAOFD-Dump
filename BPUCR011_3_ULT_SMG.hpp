@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_BPUCR011_3_ULT_SMG_HPP
+#define UE4SS_SDK_BPUCR011_3_ULT_SMG_HPP
+
+class ABPUCR011_3_ULT_SMG_C : public ASGUCR011ULTFirst
+{
+}; // Size: 0x730
+
+#endif

@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_BPUCR021_1_SKL002_SatelliteOrbSpawnProjectile_9020121_HPP
+#define UE4SS_SDK_BPUCR021_1_SKL002_SatelliteOrbSpawnProjectile_9020121_HPP
+
+class ABPUCR021_1_SKL002_SatelliteOrbSpawnProjectile_9020121_C : public ASGUCR021SatelliteOrbSpawnProjectile
+{
+}; // Size: 0x6C0
+
+#endif
